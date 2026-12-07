@@ -252,6 +252,13 @@ footer img{height:34px;background:#fff;padding:6px 10px;border-radius:4px}
         <p class="small muted">A Igrejinha de Fátima, muitas vezes associada à cidade toda, fica na Asa Sul.</p>
         <p class="fonte">Fontes: Agência Brasil (2022); Histórias de Brasília (2019); Wikipédia, citando Quadrado (2013), CNBB, Metrópoles e Correio Braziliense.</p>
       </div>
+      <div class="card" style="margin-top:16px">
+        <h3>Quem fez a sua quadra</h3>
+        <p class="small muted">Na Asa Norte, quem construiu foram sobretudo ministérios, Forças Armadas, bancos públicos e a UnB, e as quadras subiram entre os anos 60 e o fim dos 90. Escolha uma quadra para ver quem a construiu, quem a desenhou, o tamanho dos apartamentos e uma história dela.</p>
+        <div class="chips" id="qchips" role="group" aria-label="Superquadras"></div>
+        <div id="qinfo" class="small" style="min-height:64px"></div>
+        <p class="fonte">Fonte: série <a href="https://www.instagram.com/historias_de_bsb/">Quadras de Brasília</a>, do Histórias de Brasília em parceria com a 61 (2021–2026).</p>
+      </div>
     </div>
   </div>
 </div></section>
@@ -495,7 +502,7 @@ footer img{height:34px;background:#fff;padding:6px 10px;border-radius:4px}
   <ul class="fontes">
     <li><b>Moradores:</b> <a href="https://ipe.df.gov.br/documents/9915964/10216206/Asa_Norte-2021.pdf">PDAD 2021 Asa Norte</a> (IPEDF/Codeplan), relatório da localidade, sem o Noroeste, inclusive renda e parcela de mulheres. A PDAD-A 2024, a edição mais nova, publica só o Plano Piloto inteiro.</li>
     <li><b>Escolas:</b> ENEM 2025: listas por escola do Jornal de Brasília e do Correio Braziliense (23/06/2026), feitas com microdados do Inep divulgados em 22/06/2026; IDEB 2025 (Inep, 05/08/2026), via Correio Braziliense, Jornal de Brasília e SouBrasília; endereços pelo escol.as e Melhor Escola (acesso em 01/11/2026); painel do IDEB por escola descrito pelo SouBrasília (14/09/2026). UnB: Correio Braziliense (2020, 2024).</li>
-    <li><b>História e quadras:</b> Relatório do Plano Piloto (1957); Agência Senado e Agência Brasil (UnB, HUB); Correio Braziliense (2015, 2016, 2026); Ribeiro e Holanda, Cadernos Proarq (UFRJ); Histórias de Brasília (2019); Arquitetura em Notas (2024); blog de Chico Sant'Anna (2026); Metrópoles (Conceição Freitas, 2020).</li>
+    <li><b>História e quadras:</b> Relatório do Plano Piloto (1957); série <a href="https://www.instagram.com/historias_de_bsb/">Quadras de Brasília</a>, do Histórias de Brasília em parceria com a 61 (2021–2026); Agência Senado e Agência Brasil (UnB, HUB); Correio Braziliense (2015, 2016, 2026); Ribeiro e Holanda, Cadernos Proarq (UFRJ); Histórias de Brasília (2019); Arquitetura em Notas (2024); blog de Chico Sant'Anna (2026); Metrópoles (Conceição Freitas, 2020).</li>
     <li><b>Comércio e saúde:</b> Correio Braziliense (puxadinhos, 12/11/2024); Comércio Brasília (25/12/2025); Metrópoles (2018); CLDF (HRAN, 2015); Agência Senado (HUB, 2025).</li>
     <li><b>Parque, árvores e aves:</b> Almeida et al., avaliação ambiental do Parque Olhos d'Água (UnB, 2017); Ibram, "Na Trilha" (2017); Ibram e Observaves, calendário "Vamos passarinhar nos Parques do DF" (2016); Jornal de Brasília (2010, 2012, 2013); Novacap/DPJ (2022); calendário de floração e aves comuns do Plano Piloto, das fontes da página da Asa Sul.</li>
     <li><b>Comunidade:</b> Jornal de Brasília (27/01/2023, Conselho Comunitário da Asa Norte); SouBrasília (ago./2026, Rede de Vizinhos Protegidos da PMDF); Correio Braziliense (26/09/2026, 312 Norte).</li>
@@ -618,6 +625,41 @@ I.forEach((x,i)=>{const b=document.createElement('button');b.type='button';b.tex
 show(0);
 })();
 
+
+// Quem fez a sua quadra (série Quadras de Brasília, Histórias de Brasília × 61)
+(function(){
+const Q=[
+ ['102','Ministério da Guerra, apartamentos funcionais do Exército; concluída em 1972','Nauro Esteves','Nos blocos E e F, 3 quartos (163 m²) para oficiais superiores; nos G e H, 4 quartos (236 m²) para oficiais generais. As fachadas seguem um padrão, com pastilhas de cores diferentes.','https://www.instagram.com/p/DDCg67ruWiS/'],
+ ['103','Ministério da Guerra (obras a partir de 1972)','Nauro Esteves','Apartamentos de 3 quartos, de 115 a 163 m², para tenentes, capitães e oficiais superiores do Exército.','https://www.instagram.com/p/DF30F5CMO2a/'],
+ ['104','Novacap, Corpo de Bombeiros, Itamaraty e Ministério da Guerra (obras a partir de 1969)','Nauro Esteves','Apartamentos de 3 quartos, de 127 m². O CEF 104 Norte é de 1972.','https://www.instagram.com/p/CsHlX-ev5UW/'],
+ ['105','Ministério da Guerra (obras a partir de 1969)','Nauro Esteves','Apartamentos de 2 e 3 quartos, de 97 a 137 m². Na entrequadra 104/105, a Praça da Harmonia Universal, patrimônio cultural do DF desde 2007, recebe aulas gratuitas de tai chi chuan desde 1974.','https://www.instagram.com/p/CyZOqrtP0gr/'],
+ ['106','Itamaraty (obras a partir de 1975)','—','Apartamentos de 2 a 4 quartos, de 112 a 181 m². A escola classe e o jardim de infância são de abril de 1977.','https://www.instagram.com/p/Cd0laZ2rcJD/'],
+ ['108','SUCAD (construção e administração imobiliária)','Manoel Hermano','Apartamentos de 3 quartos, de 123 m². A 107, a 108, a 307 e a 308 formariam o Conjunto São Miguel, uma unidade de vizinhança como as da Asa Sul; a ideia foi cancelada nos anos 60, e os terrenos, da UnB, foram vendidos à SUCAD.','https://www.instagram.com/p/DBr_l-LMpEz/'],
+ ['203','Grupo Habitacional 21 de Agosto (obras a partir de 1971)','Luis Henrique Gomes Pessina e Ricardo Aranha','Apartamentos de 2 a 4 quartos, de 79 a 182 m². Nos blocos J e K a garagem fica no nível da rua, atrás de paredes inteiras de cobogó.','https://www.instagram.com/p/DAJ0fkVPNDS/'],
+ ['204','Ministério da Aeronáutica (obras a partir de 1986)','—','Apartamentos de 3 quartos, de 130 m². São só 4 blocos, o menor número de prédios de uma superquadra do Plano Piloto.','https://www.instagram.com/p/CacObFou5IW/'],
+ ['206','Caixa e UnB, para funcionários e professores; pronta em 1978','Marcílio Mendes Ferreira e Takudoo Takada','Todos os blocos subiram em 16 meses: foi a primeira superquadra da cidade erguida e urbanizada de uma vez. Apartamentos de 3 quartos, de 120 m². A comercial 205/206, de 1979, foi um projeto experimental pensado como um grande shopping de administração única.','https://www.instagram.com/p/CwvD_Mqubgp/'],
+ ['208','Exército, Encol e Organizações Paulo Octavio (obras a partir de 1988)','Newton Godoy, Márcia Almeida e Vera Ramos','Apartamentos de 2 a 4 quartos, de 84 a 263 m². Todos os blocos levam o nome de uma personalidade, muitas ligadas à história de Brasília.','https://www.instagram.com/p/DL3fLqqMz0O/'],
+ ['209','Só empresas particulares (obras a partir de 1977)','—','Apartamentos de 2 a 4 quartos, de 55 a 570 m², os maiores com cobertura.','https://www.instagram.com/p/Cvf7dQWPcZq/'],
+ ['214','Empresas particulares (obras a partir de 1999)','—','Apartamentos de 2 e 3 quartos, de 78 a 213 m². Fica em frente ao Parque Olhos d’Água.','https://www.instagram.com/p/CbkmiDIOb0G/'],
+ ['302','Caixa, para a Câmara dos Deputados; pronta em 1973','Eduardo Negri','Apartamentos de 4 quartos, de 238 m², reformados entre 2007 e 2014. O mesmo projeto foi repetido na 202 Norte sem autorização, e o arquiteto ganhou na Justiça os direitos autorais.','https://www.instagram.com/p/C9KxADfMtGa/'],
+ ['303','Ministério da Guerra e empresas particulares (obras a partir de 1960)','—','Apartamentos de 2 a 4 quartos, de 65 a 450 m². A Escola Parque 303/304 é de 1977, e na comercial funcionou o Martinica Café, aberto em 1990.','https://www.instagram.com/p/DIoOPA8sRYq/'],
+ ['306','Ministério da Guerra, para subtenentes e sargentos (1966–1972)','Nauro Esteves','Apartamentos de 2 e 3 quartos, de 59 a 105 m².','https://www.instagram.com/p/C0R5ro7OhQu/'],
+ ['307','Novacap, UnB, Itamaraty e SUCAD (obras a partir de 1966)','Manoel Hermano','Todos os apartamentos têm 3 quartos e 115 m². Mesmo projeto da 108 e da 308.','https://www.instagram.com/p/DEN3TVzPf5B/'],
+ ['308','Novacap, UnB, Itamaraty e SUCAD (obras a partir de 1965)','Manoel Hermano','Apartamentos de 3 quartos, de 115 m². A escola Pedacinho do Céu está na 108/308 desde 1983.','https://www.instagram.com/p/Crl-oHIP455/'],
+ ['309','UnB e Caixa (obras a partir de 1989)','—','Apartamentos de 2 a 4 quartos, de 70 a 182 m², em prédios com nomes de músicos, como Chopin e Tom Jobim.','https://www.instagram.com/p/CVnfwiNLyfs/'],
+ ['312','IAPB (bancários); ocupação a partir de 1966','Luigi Pratesi','A primeira quadra da Asa Norte a ficar completa, com apartamentos de 2 e 3 quartos, de 75 a 86 m². Os primeiros moradores vieram quase todos do Rio e do Ceará. A escola classe é de 1963.','https://www.instagram.com/p/CuaT9F7v0qE/'],
+ ['313','Banco do Brasil (obras a partir de 1975)','Manoel Hermano','Apartamentos de 2 e 3 quartos, de 70 a 120 m². A quadra tem bloco L no lugar do bloco K.','https://www.instagram.com/p/CtO39fSOiOM/'],
+ ['314','Banco do Brasil (obras a partir de 1975)','Manoel Hermano, nos primeiros prédios','Apartamentos de 2 a 4 quartos, de 60 a 160 m².','https://www.instagram.com/p/DKPZ4u9NL3M/'],
+ ['316','Banco do Brasil e empresas particulares (obras a partir de 1977)','Manoel Hermano, nos primeiros blocos','Apartamentos de 1 a 3 quartos, de 45 a 119 m². A escola classe é de 1984, e ao lado fica o templo em pirâmide da Igreja Messiânica (1977).','https://www.instagram.com/p/C2Uur78s8mO/'],
+ ['402','IAPC (comerciários) e Codeplan (obras a partir de 1966)','—','Apartamentos de 2 a 4 quartos, de 44 a 160 m². Foi a última quadra 400 da Asa Norte a ser construída, e tem muitos ipês.','https://www.instagram.com/p/C5ReJ9xPq_S/'],
+ ['408','Novacap, Corpo de Bombeiros e STM; pronta em 1967','Milton Ramos','Apartamentos de 2 e 3 quartos, de 50 a 124 m². Com a 407, formava o Conjunto São Jorge. Na comercial está o bar Pôr do Sol, aberto em 1998.','https://www.instagram.com/p/C-sulVdPhCy/']
+];
+const ch=document.getElementById('qchips'), inf=document.getElementById('qinfo'); if(!ch) return;
+function show(i){ [...ch.children].forEach((b,k)=>b.setAttribute('aria-pressed',k===i)); const q=Q[i];
+  inf.innerHTML='<p style="margin:0"><b style="font-size:18px">SQN '+q[0]+'</b> · <span class="tag">'+q[1]+'</span></p><p style="margin:6px 0 0">'+(q[2]!=='—'?'<b>Projeto:</b> '+q[2]+'. ':'')+q[3]+'</p>'+(q[4]?'<p class="xs" style="margin:8px 0 0"><a href="'+q[4]+'" target="_blank" rel="noopener">Ver a quadra na série Quadras de Brasília ↗</a></p>':''); }
+Q.forEach((q,i)=>{ const b=document.createElement('button'); b.type='button'; b.textContent=q[0]; b.onclick=()=>show(i); ch.append(b); });
+show(Q.findIndex(q=>q[0]==='312'));
+})();
 
 </script>
 </body>

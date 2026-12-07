@@ -250,10 +250,10 @@ footer img{height:34px;background:#fff;padding:6px 10px;border-radius:4px}
   </div>
     <div class="card" style="margin-top:16px">
     <h3>Quem fez a sua quadra</h3>
-    <p class="small muted">Juscelino entregou superquadras aos institutos de previdência e a bancos públicos, que construíram os primeiros blocos. Escolha uma quadra para ver a origem.</p>
+    <p class="small muted">Juscelino entregou superquadras aos institutos de previdência, a bancos e a ministérios, que construíram os primeiros blocos. Escolha uma quadra para ver quem a construiu, quem a desenhou, o tamanho dos apartamentos e uma história dela.</p>
     <div class="chips" id="qchips" role="group" aria-label="Superquadras"></div>
     <div id="qinfo" class="small" style="min-height:64px"></div>
-    <p class="fonte">Fonte: Ferreira e Gorovitz, <i>A Invenção da Superquadra</i>, Iphan, 2008, p. 42–65.</p>
+    <p class="fonte">Fontes: Ferreira e Gorovitz, <i>A Invenção da Superquadra</i>, Iphan, 2008, p. 42–65; série <a href="https://www.instagram.com/historias_de_bsb/">Quadras de Brasília</a>, do Histórias de Brasília em parceria com a 61 (2021–2026).</p>
   </div>
 
 </div></section>
@@ -519,7 +519,7 @@ footer img{height:34px;background:#fff;padding:6px 10px;border-radius:4px}
   <ul class="fontes">
     <li><b>Moradores:</b> PDAD 2021 Asa Sul (IPEDF/Codeplan), base principal, inclusive renda; PDAD 2018 só para a população de 2018. A PDAD-A 2024, a edição mais nova, publica só o Plano Piloto inteiro. O IBGE não trata a Asa Sul como bairro separado no Censo 2022.</li>
     <li><b>Escolas:</b> ENEM 2025: rankings por escola do Jornal de Brasília e do Correio Braziliense (23/06/2026), feitos com microdados do Inep divulgados em 22/06/2026; IDEB 2025 (Inep, 05/08/2026).</li>
-    <li><b>História e superquadras:</b> Marcílio Mendes Ferreira e Matheus Gorovitz, <i>A Invenção da Superquadra</i> (Iphan, 2008); Decreto GDF 10.829/1987; Portaria Iphan 314/1992; imprensa local com data em cada bloco.</li>
+    <li><b>História e superquadras:</b> Marcílio Mendes Ferreira e Matheus Gorovitz, <i>A Invenção da Superquadra</i> (Iphan, 2008); série <a href="https://www.instagram.com/historias_de_bsb/">Quadras de Brasília</a>, do Histórias de Brasília em parceria com a 61 (2021–2026); Decreto GDF 10.829/1987; Portaria Iphan 314/1992; imprensa local com data em cada bloco.</li>
     <li><b>Comércio:</b> Andréia Ramos Pinheiro, dissertação UnB (2020); Correio Braziliense (especial W3, 2026; lei dos puxadinhos, 2022); PDAD.</li>
     <li><b>Árvores:</b> Lima e Silva Júnior, REVSBAU (2010); Novacap/DPJ (2022); Jornal de Brasília e Correio Braziliense (floração).</li>
     <li><b>Aves:</b> Mayara Machado Guimarães, dissertação UnB (2020); IBRAM.</li>
@@ -737,25 +737,44 @@ show(0);
 // Quem fez a sua quadra (livro A Invenção da Superquadra, Iphan 2008)
 (function(){
 const Q=[
- ['104','CAPFESP (ferroviários)','Oscar Niemeyer, depois reformulado pela Codebras','Em boa parte dos blocos, do projeto original só restaram as colunas do pilotis.'],
- ['105','IAPI (industriários)','Hélio Uchôa, do escritório de Lucio Costa','Janelas tipo guilhotina com contrapeso, cobogós de cerâmica vermelha e aquecimento central.'],
- ['106','IAPC (comerciários)','Oscar Niemeyer','Uma das quadras pioneiras da Asa Sul.'],
- ['107','IAPETC (transportes)','Oscar Niemeyer','Concluída em 21 de março de 1960, um mês antes da inauguração da cidade.'],
- ['108','IAPB (bancários)','Oscar Niemeyer','Aqui está o primeiro prédio residencial de Brasília: 11 blocos e 456 apartamentos entregues em 2 de fevereiro de 1960.'],
- ['109','IAPB (bancários)','Aldary Toledo, João Filgueiras Lima (Lelé) e Luigi Pratesi','Só 5 blocos, enormes (133 × 15 m), e um bosque no meio.'],
- ['113','Graça Couto, a primeira iniciativa privada de qualidade','Jaci Ferreira Hargreaves','Edifícios Laranjeiras, Tijuca, Gávea (1961–62) e Leme (1964).'],
- ['114','Banco do Brasil','Marcelo Campello e Sérgio Rocha','As quadras do Banco do Brasil têm apartamentos vazados, salas viradas para o nascente e foram o primeiro projeto com garagem subterrânea.'],
- ['206 a 208','Ipase','Oscar Niemeyer','A 207 (1974) é a única quadra da Asa Sul com implantação diferente, de torres giradas.'],
- ['305','IAPI (industriários)','Hélio Uchôa','Mesma família de projeto da 105.'],
- ['308','Banco do Brasil','Marcelo Campello e Sérgio Rocha; paisagismo de Roberto Burle Marx','A "quadra-modelo". As quadras do Banco do Brasil são tidas como as mais intactas.'],
- ['309','Guarantã','Alberto Mascarenhas Braga','"Qualidade arquitetônica indiscutível", diz o livro.'],
- ['411 a 413','Blocos "JK"','—','28 blocos e 840 apartamentos de um quarto, erguidos em 210 dias úteis.']
+ ['102','Codebrás, Banco Central, Colmeia e Ministério do Exército (obras a partir de 1973)','Nauro Esteves e Eduardo Negri','Apartamentos de 3 e 4 quartos, de 113 a 185 m². Jardim de infância de 1975. O Cine Centro São Francisco, aberto em 1976 entre a 102 e a 103, nunca teve cinema, apesar do nome.','https://www.instagram.com/p/CwJLHWLP5KF/'],
+ ['103','Banco da Lavoura de Minas Gerais e empresas particulares (obras a partir de 1959)','Hermano Montenegro, na maioria dos blocos','Apartamentos de 1 a 4 quartos, de 33 a 151 m². A escola classe, hoje CEF 03, é de 1977.','https://www.instagram.com/p/C6ruFTvPkC6/'],
+ ['104','CAPFESP (ferroviários) e Codebrás (obras a partir de 1960)','Oscar Niemeyer, depois reformulado pela Codebrás','Em boa parte dos blocos, do projeto original só restaram as colunas do pilotis. Apartamentos de 2 a 5 quartos, de 96 a 236 m², muitos feitos para diplomatas e militares. Dado Villa-Lobos, da Legião Urbana, chegou à quadra com a família em 1971.','https://www.instagram.com/p/CzEOPigMlZT/'],
+ ['105','IAPI (industriários), concluída em 1960','Hélio Uchôa, do escritório de Lucio Costa','A única quadra com todos os prédios paralelos entre si e perpendiculares ao Eixão. Janelas guilhotina com contrapeso, cobogós de cerâmica vermelha e aquecimento central. Ali ficou o apartamento-modelo decorado para visitação em 1960, e em 1961 a festa junina da quadra deu origem à Festa dos Estados. Apartamentos de 3 quartos (131 m²) e de 4 quartos (166 m²).','https://www.instagram.com/p/DCR7EEmvR1t/'],
+ ['106','IAPC (comerciários), obras a partir de 1957','Oscar Niemeyer','Uma das pioneiras: o bloco D foi inaugurado em 20 de junho de 1959. Apartamentos de 2 a 4 quartos, de 96 a 264 m². A escola classe é de 1960, e o Cine Brasília, na entrequadra 106/107, funciona desde 22 de abril de 1960.','https://www.instagram.com/p/CV5Sy8wMURk/'],
+ ['107','IAPETC (transportes)','Oscar Niemeyer','Concluída em 21 de março de 1960, um mês antes da inauguração da cidade.',''],
+ ['108','IAPB (bancários)','Oscar Niemeyer','Aqui está o primeiro prédio residencial de Brasília: 11 blocos e 456 apartamentos entregues em 2 de fevereiro de 1960.',''],
+ ['109','IAPB (bancários), para diretores e altos funcionários','Aldary Toledo, João Filgueiras Lima (Lelé) e Luigi Pratesi','Só 5 blocos, enormes (133 × 15 m), e um bosque no meio. Apartamentos de 3 e 4 quartos, de 147 e 171 m². Na comercial está o Beirute, aberto em 1966, o bar mais antigo da quadra ainda em atividade.','https://www.instagram.com/p/DMlnIjZslTE/'],
+ ['112','Novacap, Superior Tribunal Militar e empresas particulares (obras a partir de 1967)','Nauro Esteves e Alberto Braga, nos primeiros blocos','Apartamentos de 3 e 4 quartos, de 98 a 225 m².','https://www.instagram.com/p/CdQh1C4Odtz/'],
+ ['113','Graça Couto, a primeira iniciativa privada de qualidade','Jaci Ferreira Hargreaves','Edifícios Laranjeiras, Tijuca, Gávea (1961–62) e Leme (1964).',''],
+ ['114','Banco do Brasil, concluída em 1961','Marcelo Campello e Sérgio Rocha','As quadras do Banco do Brasil têm apartamentos vazados, salas viradas para o nascente e foram o primeiro projeto com garagem subterrânea. Apartamentos de 2 a 4 quartos, de 114 a 245 m²; os blocos C e E têm só 4 andares.','https://www.instagram.com/p/CstPuGsuTPe/'],
+ ['203','Caixa, Petrobras e Banco da Lavoura de Minas Gerais (obras a partir de 1961)','Milton Ramos, Marcílio Mendes Ferreira, Takudoo Takada e Claudio Fontes','Apartamentos de 2 a 4 quartos, de 70 a 300 m². No bloco G, todos os apartamentos foram entregues com painéis de Athos Bulcão; o bloco C tem o selo Arquitetura de Brasília, do CAU/DF.','https://www.instagram.com/p/CcspRoQszvu/'],
+ ['204','Banco do Brasil (obras a partir de 1960)','—','Apartamentos de 2 e 3 quartos, de 80 a 133 m². Prefeitura de quadra desde 1978. O bloco K ganhou em 2020 o selo Arquitetura de Brasília, do CAU/DF, por preservar o projeto original.','https://www.instagram.com/p/CbARrSeOIe7/'],
+ ['205','GTB, Codebrás, IAPM (marítimos) e Banco do Brasil (obras a partir de 1967)','—','Apartamentos de 1 a 3 quartos, de 42 a 143 m². Prefeitura de quadra desde 1993 e um parcão, um parquinho só para cachorros.','https://www.instagram.com/p/Cu-YRsrv3p0/'],
+ ['206 a 208','Ipase','Oscar Niemeyer','A 207 (1974) é a única quadra da Asa Sul com implantação diferente, de torres giradas.',''],
+ ['209','Ministério da Guerra, para oficiais do Exército (obras a partir de 1966)','Eduardo Negri','Apartamentos de 3 quartos, de 100 a 140 m². A escola classe é de 1977.','https://www.instagram.com/p/DA_rxHOv1t1/'],
+ ['211','Banco do Brasil (obras a partir de 1972)','José Hipólito Camurça dos Santos, nos primeiros blocos','Apartamentos de 2 a 4 quartos, de 62 a 190 m². A Escola Parque 210/211 é de 1992.','https://www.instagram.com/p/Ce8v56luU7y/'],
+ ['212','Estado-Maior das Forças Armadas e empresas particulares (obras a partir de 1969)','—','Apartamentos de 38 a 168 m².','https://www.instagram.com/p/DFFqv-guQw1/'],
+ ['213','Itamaraty, Banco do Brasil e empresas particulares (obras a partir de 1972)','Elvin Dubugras e José Hipólito Camurça','Apartamentos de 3 e 4 quartos, de 118 a 222 m².','https://www.instagram.com/p/DHtqai5vDG5/'],
+ ['302','Caixa (obras a partir de 1970)','—','Apartamentos de 3 e 4 quartos, de 115 a 262 m². Tem duas comerciais: a da Rua das Farmácias, na W3, e a 302/303.','https://www.instagram.com/p/CeYofpBuz5R/'],
+ ['304','CAPFESP (ferroviários) e Codebrás (obras a partir de 1959)','Oscar Niemeyer e a equipe da Codebrás','Apartamentos de 3 e 4 quartos, de 100 a 171 m². A escola classe é de 1961, e o supermercado da 304/305 foi um dos primeiros da cidade.','https://www.instagram.com/p/Ct3-8fLOrYm/'],
+ ['305','IAPI (industriários), concluída em 1962','Hélio Uchôa','O mesmo projeto da 105, com acabamentos e esquadrias simplificados para baratear. Apartamentos de 3 quartos (134 m²) e de 4 quartos (169 m²). A escola classe é de 1967.','https://www.instagram.com/p/DGv7PlMvJv6/'],
+ ['307','Iapetec (transportes de cargas), obras a partir de 1967','—','Apartamentos de 2 a 4 quartos, de 75 a 160 m². Antes dos prédios, o terreno foi o acampamento de quem construía a 107.','https://www.instagram.com/p/C1At8AwPEZP/'],
+ ['308','Banco do Brasil','Marcelo Campello e Sérgio Rocha; paisagismo de Roberto Burle Marx','A "quadra-modelo". As quadras do Banco do Brasil são tidas como as mais intactas.',''],
+ ['309','Guarantã','Alberto Mascarenhas Braga','"Qualidade arquitetônica indiscutível", diz o livro.',''],
+ ['312','Caixa, Ministério da Viação e empresas particulares (obras a partir de 1965)','Marcílio Mendes Ferreira e Takudoo Takada','Apartamentos de 2 a 4 quartos, de 70 a 420 m², com fachadas de cobogó e azulejo.','https://www.instagram.com/p/CZ4Mt1jOaKa/'],
+ ['316','Governo Federal, STF e empresas particulares (obras a partir de 1969)','—','Apartamentos de 3 a 5 quartos, de 157 a 270 m². A escola classe (1971) e o jardim de infância têm obras de Athos Bulcão.','https://www.instagram.com/p/Cq-q9TbsCPR/'],
+ ['402','DNPV (portos e vias navegáveis), obras a partir de 1975','Celso Lélis e Cornélio Moraes Netto','Apartamentos de 2 e 3 quartos, de 62 a 103 m². A quadra não é quadrada: o desenho se ajusta ao Setor de Autarquias Sul.','https://www.instagram.com/p/CcIVCzEOgzE/'],
+ ['403','PM, Corpo de Bombeiros, Novacap e Embaixada do Reino Unido (obras a partir de 1966)','—','Apartamentos de 2 e 3 quartos, de 50 a 144 m². O bloco S era o único prédio residencial do Plano Piloto projetado por um arquiteto estrangeiro, a pedido da embaixada britânica; começou a ser demolido em 2023 para dar lugar a um novo. Na comercial ficava o Gate’s Pub (1979–2015).','https://www.instagram.com/p/Czq2tonsCNM/'],
+ ['410','Novacap, IAPI e PM (obras a partir de 1966)','Nauro Esteves','Apartamentos de 1 a 3 quartos, de 29 a 87 m². A escola classe é de 1967. Antes da comercial, o terreno era uma pista de bicicross.','https://www.instagram.com/p/C3KtL4EManL/'],
+ ['411 a 413','Blocos "JK"','—','28 blocos e 840 apartamentos de um quarto, erguidos em 210 dias úteis.',''],
+ ['414','Caixa, MEC, Aeronáutica e Fundação da Casa Popular (obras a partir de 1959)','—','Apartamentos de 2 e 3 quartos, de 67 a 100 m²; o bloco H tem lofts duplex de 179 m².','https://www.instagram.com/p/DJUgBN3vi08/']
 ];
 const ch=document.getElementById('qchips'), inf=document.getElementById('qinfo'); if(!ch) return;
 function show(i){ [...ch.children].forEach((b,k)=>b.setAttribute('aria-pressed',k===i)); const q=Q[i];
-  inf.innerHTML='<p style="margin:0"><b style="font-size:18px">SQS '+q[0]+'</b> · <span class="tag">'+q[1]+'</span></p><p style="margin:6px 0 0"><b>Projeto:</b> '+q[2]+'. '+q[3]+'</p>'; }
+  inf.innerHTML='<p style="margin:0"><b style="font-size:18px">SQS '+q[0]+'</b> · <span class="tag">'+q[1]+'</span></p><p style="margin:6px 0 0">'+(q[2]!=='—'?'<b>Projeto:</b> '+q[2]+'. ':'')+q[3]+'</p>'+(q[4]?'<p class="xs" style="margin:8px 0 0"><a href="'+q[4]+'" target="_blank" rel="noopener">Ver a quadra na série Quadras de Brasília ↗</a></p>':''); }
 Q.forEach((q,i)=>{ const b=document.createElement('button'); b.type='button'; b.textContent=q[0]; b.onclick=()=>show(i); ch.append(b); });
-show(4);
+show(Q.findIndex(q=>q[0]==='108'));
 })();
 
 </script>
