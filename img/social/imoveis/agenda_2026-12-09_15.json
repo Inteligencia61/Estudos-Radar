@@ -1,0 +1,222 @@
+{
+ "criado": "2026-12-08",
+ "pedido": "Pablo: mínimo 3 de venda + 1 de aluguel por dia; 12798 aluguel de 09/12 17h tem tarefa própria",
+ "posts": [
+  {
+   "data": "2026-12-09",
+   "hora": 11,
+   "codigo": "12765",
+   "prefixo": "SQS109",
+   "inicio_legenda": "SQS 109 · Asa Sul",
+   "finalidade": "venda"
+  },
+  {
+   "data": "2026-12-09",
+   "hora": 15,
+   "codigo": "12690",
+   "prefixo": "SQN211-cob",
+   "inicio_legenda": "SQN 211 · Asa Norte",
+   "finalidade": "venda"
+  },
+  {
+   "data": "2026-12-09",
+   "hora": 19,
+   "codigo": "12711",
+   "prefixo": "SHINQL16",
+   "inicio_legenda": "SHIN QL 16 · Lago Norte",
+   "finalidade": "venda"
+  },
+  {
+   "data": "2026-12-10",
+   "hora": 11,
+   "codigo": "12723",
+   "prefixo": "SQS207",
+   "inicio_legenda": "SQS 207 · Asa Sul",
+   "finalidade": "venda"
+  },
+  {
+   "data": "2026-12-10",
+   "hora": 15,
+   "codigo": "12548",
+   "prefixo": "AvPauBrasil",
+   "inicio_legenda": "Av. Pau Brasil · Águas Claras",
+   "finalidade": "venda"
+  },
+  {
+   "data": "2026-12-10",
+   "hora": 17,
+   "codigo": "12641",
+   "prefixo": "SHTN-aluguel",
+   "inicio_legenda": "Aluguel · SHTN · Life Resort",
+   "finalidade": "aluguel"
+  },
+  {
+   "data": "2026-12-10",
+   "hora": 19,
+   "codigo": "12689",
+   "prefixo": "SQNW302",
+   "inicio_legenda": "SQNW 302 · Noroeste",
+   "finalidade": "venda"
+  },
+  {
+   "data": "2026-12-11",
+   "hora": 11,
+   "codigo": "12483",
+   "prefixo": "SQSW300",
+   "inicio_legenda": "SQSW 300 · Sudoeste",
+   "finalidade": "venda"
+  },
+  {
+   "data": "2026-12-11",
+   "hora": 15,
+   "codigo": "11993",
+   "prefixo": "SMDB13",
+   "inicio_legenda": "SMDB 13 · Lago Sul",
+   "finalidade": "venda"
+  },
+  {
+   "data": "2026-12-11",
+   "hora": 17,
+   "codigo": "9262",
+   "prefixo": "JB-VI-aluguel",
+   "inicio_legenda": "Aluguel · Condomínio Jardim Botânico VI",
+   "finalidade": "aluguel"
+  },
+  {
+   "data": "2026-12-11",
+   "hora": 19,
+   "codigo": "10809",
+   "prefixo": "SQN304",
+   "inicio_legenda": "SQN 304 · Asa Norte",
+   "finalidade": "venda"
+  },
+  {
+   "data": "2026-12-12",
+   "hora": 11,
+   "codigo": "12531",
+   "prefixo": "SQS309",
+   "inicio_legenda": "SQS 309 · Asa Sul",
+   "finalidade": "venda"
+  },
+  {
+   "data": "2026-12-12",
+   "hora": 15,
+   "codigo": "12716",
+   "prefixo": "JardimBotanicoIII",
+   "inicio_legenda": "Jardim Botânico III",
+   "finalidade": "venda"
+  },
+  {
+   "data": "2026-12-12",
+   "hora": 17,
+   "codigo": "12222",
+   "prefixo": "SHISQL2-aluguel",
+   "inicio_legenda": "Aluguel · SHIS QL 2 · Lago Sul",
+   "finalidade": "aluguel"
+  },
+  {
+   "data": "2026-12-12",
+   "hora": 19,
+   "codigo": "12342",
+   "prefixo": "SQNW109-cob",
+   "inicio_legenda": "SQNW 109 · Noroeste",
+   "finalidade": "venda"
+  },
+  {
+   "data": "2026-12-13",
+   "hora": 11,
+   "codigo": "9411",
+   "prefixo": "SQS109",
+   "inicio_legenda": "SQS 109 · Asa Sul",
+   "finalidade": "venda"
+  },
+  {
+   "data": "2026-12-13",
+   "hora": 15,
+   "codigo": "12422",
+   "prefixo": "SHINQL16-casa",
+   "inicio_legenda": "SHIN QL 16 · Lago Norte",
+   "finalidade": "venda"
+  },
+  {
+   "data": "2026-12-13",
+   "hora": 17,
+   "codigo": "12627",
+   "prefixo": "SQNW311-aluguel",
+   "inicio_legenda": "Aluguel · SQNW 311 · Noroeste",
+   "finalidade": "aluguel"
+  },
+  {
+   "data": "2026-12-13",
+   "hora": 21,
+   "codigo": "12635",
+   "prefixo": "Rua24Norte",
+   "inicio_legenda": "Rua 24 Norte · Águas Claras",
+   "finalidade": "venda"
+  },
+  {
+   "data": "2026-12-14",
+   "hora": 11,
+   "codigo": "12574",
+   "prefixo": "SQN310",
+   "inicio_legenda": "SQN 310 · Asa Norte",
+   "finalidade": "venda"
+  },
+  {
+   "data": "2026-12-14",
+   "hora": 15,
+   "codigo": "12747",
+   "prefixo": "SHISQI1",
+   "inicio_legenda": "SHIS QI 1 · Lago Sul",
+   "finalidade": "venda"
+  },
+  {
+   "data": "2026-12-14",
+   "hora": 17,
+   "codigo": "10486",
+   "prefixo": "SHINQI11-aluguel",
+   "inicio_legenda": "Aluguel · SHIN QI 11 · Lago Norte",
+   "finalidade": "aluguel"
+  },
+  {
+   "data": "2026-12-14",
+   "hora": 19,
+   "codigo": "12242",
+   "prefixo": "SQSW303",
+   "inicio_legenda": "SQSW 303 · Sudoeste",
+   "finalidade": "venda"
+  },
+  {
+   "data": "2026-12-15",
+   "hora": 11,
+   "codigo": "11250",
+   "prefixo": "SQN310-cob",
+   "inicio_legenda": "SQN 310 · Asa Norte",
+   "finalidade": "venda"
+  },
+  {
+   "data": "2026-12-15",
+   "hora": 15,
+   "codigo": "12734",
+   "prefixo": "SQS207",
+   "inicio_legenda": "SQS 207 · Asa Sul",
+   "finalidade": "venda"
+  },
+  {
+   "data": "2026-12-15",
+   "hora": 17,
+   "codigo": "431",
+   "prefixo": "SHINQI1-aluguel",
+   "inicio_legenda": "Aluguel · SHIN QI 1 · Lago Norte",
+   "finalidade": "aluguel"
+  },
+  {
+   "data": "2026-12-15",
+   "hora": 19,
+   "codigo": "12722",
+   "prefixo": "SQN214",
+   "inicio_legenda": "SQN 214 · Asa Norte",
+   "finalidade": "venda"
+  }
+ ]
+}
