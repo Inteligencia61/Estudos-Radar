@@ -59,15 +59,6 @@
    "finalidade": "venda"
   },
   {
-   "data": "2026-12-10",
-   "hora": 21,
-   "codigo": "12807",
-   "prefixo": "VicentePires-QD2-aluguel",
-   "inicio_legenda": "Vicente Pires · Quadra 2",
-   "finalidade": "aluguel",
-   "extra": "imóvel novo de 09/12 (regra de 29/11)"
-  },
-  {
    "data": "2026-12-11",
    "hora": 11,
    "codigo": "12483",
