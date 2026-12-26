@@ -1,0 +1,272 @@
+/**
+ * 61 IMÓVEIS | PORTAL V16 + ESTÚDIO PULSO V6
+ * Design contract for Claude — 26/12/2026.
+ * Preserve visual decisions already made. Existing production data/content belong to Claude.
+ * Use semantic variables. Do not recolor every screen just to use all brand colors.
+ * Font assets already present in 01_ESTUDIO_PULSO zip and V16 assets.
+ * Brand Book colors and prototype colors are distinct: don't replace one by the other.
+ */
+:root {
+  /* BRAND — official from Brand Book v1.2 */
+  --brand-navy: #000D3B;
+  --brand-blue: #74BEEA;
+  --brand-fuchsia: #ED1165;
+  --brand-yellow: #FFCB08;
+  --brand-green: #39B54A;
+  --brand-gray: #A7A9AC;
+
+  /* PORTAL V16 — common visual envelope: menus, footer, editorial, Morar, PDF */
+  --portal-petrol: #163439;
+  --portal-cream: #F5F2E9;
+  --portal-ink: #162E32;
+  --portal-muted: #526366;
+  --portal-blue-soft: #A9D2E6;
+  --portal-yellow-soft: #F3D66D;
+  --portal-lime: #D6E786;
+  --paper-white: #FFFFFF;
+  --paper-soft: #FFFDF6;
+  --rule: #C9D4D1;
+  --rule-strong: #A5B4B0;
+
+  /* Legacy V16 variable aliases (preserve existing stylesheet contract) */
+  --paper: var(--portal-cream);
+  --petrol: var(--portal-petrol);
+  --pink: var(--brand-fuchsia);
+  --blue: var(--portal-blue-soft);
+  --yellow: var(--portal-yellow-soft);
+  --lime: var(--portal-lime);
+
+  /* ESTÚDIO PULSO V6 — analysis theme: color denotes the question, not ranking */
+  --analysis-price: #527AFF;   /* tabela/preço por m²; cobalto */
+  --analysis-compare: #BCA4FF; /* comparação entre bairros; violeta */
+  --analysis-rooms: #F0BF73;   /* quartos/tipologias; dourado */
+  --analysis-trend: #A6E5C4;   /* evolução; menta */
+  --analysis-stock: #FF9E82;   /* estoque/oferta; coral */
+  --analysis-rent: #8FD5E3;    /* locação; água */
+  --analysis-series-a: var(--brand-blue);
+  --analysis-series-b: var(--brand-fuchsia);
+  --analysis-spotlight: var(--brand-yellow);
+  --analysis-liquidity: var(--brand-green);
+  --analysis-neutral: #A7A9AC; /* comparativo auxiliar, benchmark apenas se fornecido */
+  --analysis-grid-light: #C9D4D1;
+  --analysis-grid-dark: #496764; /* original Studio */
+  --chart-library-grid-dark: #587274; /* library panel */
+  --chart-library-muted: #516A6B;
+  --chart-library-stock-surface: #EAF4F9;
+  --chart-library-liquidity-surface: #EBF6EC;
+  --analysis-ink: #000D3B;
+  --analysis-dark: #0C1920;
+  --analysis-dark-surface: #102128;
+  --analysis-dark-text: #EAF0EA;
+  --analysis-dark-muted: #B6C8C6;
+  --analysis-dark-border: #34504F;
+  --analysis-light: #F1F0E8;
+
+  /* Asa Norte premium editorial V16 — block-specific approved accents */
+  --study-sheet: #FAF5E9;
+  --study-navy: #122C44;
+  --study-electric: #2549BF;
+  --study-deep-panel: #132C47;
+  --study-gold: #F2D97C;
+  --study-copy: #374E5B;
+  --study-rule: #BBC1BD;
+  --study-caption: #EAE5D8;
+
+  /* Typography V16 + V6. Load local licensed WOFF2 or existing TTF; no network dependency. */
+  --font-display: "Barlow Condensed", BarlowCondensed, Barlow, Impact, sans-serif;
+  --font-portal-body: Arial, Helvetica, sans-serif;
+  --font-morar-body: Inter, Arial, Helvetica, sans-serif; /* template 04, coherent with Pulso; V16 portal body Arial */
+  --font-analysis: Inter, Arial, Helvetica, sans-serif;
+  --font-mono: "DM Mono", DMMono, DM, ui-monospace, monospace;
+  --font-study-editorial: Georgia, "Times New Roman", serif;
+  --font-heading: var(--font-display);
+  --font-body: var(--font-analysis);
+  --fw-regular: 400;
+  --fw-semibold: 600; /* use installed 700 if 600 unavailable */
+  --fw-bold: 700;
+  --tracking-display: -0.027em;
+  --tracking-label: 0.07em;
+  --line-display: 0.98;
+  --line-body: 1.55;
+  --font-caption: 0.8125rem; /* 13px, secondary */
+  --font-label: 0.875rem; /* 14px regular labels */
+  --font-body-size: 1rem; /* 16px */
+  --font-lead: clamp(1.0625rem,1.6vw,1.25rem);
+  --font-card-title: clamp(1.375rem,2.5vw,1.625rem);
+  --font-section: clamp(2.375rem,5vw,4.25rem);
+  --font-hero: clamp(3.0625rem,6.5vw,6.25rem);
+  --font-pulso-studio-hero: clamp(4.35rem,9vw,9.35rem);
+  --font-study-title: clamp(2.55rem,5.45vw,5.35rem);
+  --font-kpi: clamp(2.6rem,4.4vw,4.65rem);
+  --font-chart-title: clamp(1.5rem,3vw,2.5rem);
+  --font-chart-axis: 0.875rem;
+  --font-chart-legend: 0.875rem;
+  --font-chart-label: 1rem;
+  --font-chart-note: 0.8125rem;
+
+  /* Spacing, container, low images per Pablo's corrections */
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px;
+  --space-5: 20px; --space-6: 24px; --space-7: 32px; --space-8: 40px;
+  --space-9: 48px; --space-10: 64px; --space-11: 80px; --space-12: 96px;
+  --container-portal: 1440px;
+  --container-study: 1240px;
+  --container-gutter: clamp(16px,4vw,64px);
+  --section-gap: clamp(32px,5vw,64px);
+  --card-gap: clamp(12px,2vw,24px);
+  --card-padding: clamp(16px,2vw,24px);
+  --grid-unit: 4px;
+  --header-min-height: 76px;
+  --touch-target: 44px;
+  --hero-height-max: 365px;
+  --hero-height-fluid: clamp(230px,27vw,365px);
+  --card-image-height-max: 185px;
+  --image-ratio-hero: 2 / 1;
+  --image-ratio-card: 3 / 2;
+  --image-ratio-profile: 4 / 5;
+  --image-ratio-film: 16 / 9;
+
+  /* Geometry and motion */
+  --radius-small: 3px;
+  --radius-medium: 6px;
+  --radius-large: 10px;
+  --radius-pill: 999px;
+  --border-width: 1px;
+  --shadow-soft: 0 8px 24px rgba(22,52,57,.10);
+  --shadow-analysis: 0 16px 32px -18px rgba(23,42,78,.45);
+  --chart-line: 2.5px;
+  --chart-line-emphasis: 3px;
+  --chart-reference: 1px;
+  --chart-grid: 1px;
+  --chart-grid-opacity: .55;
+  --chart-point-radius: 4px;
+  --chart-library-panel-radius: 8px;
+  --chart-library-desktop-width: 1200px;
+  --chart-library-desktop-height: 780px;
+  --chart-library-mobile-width: 390px;
+  --chart-library-mobile-height: 880px;
+  --chart-library-desktop-padding: 36px;
+  --chart-library-mobile-padding: 20px;
+  --chart-library-title-desktop: 64px;
+  --chart-library-title-mobile: 35px;
+  --chart-library-axis-desktop: 13px;
+  --chart-library-axis-mobile: 10px;
+  --chart-library-legend-desktop: 13px;
+  --chart-library-legend-mobile: 10px;
+  --chart-temporal-primary-desktop: 3.5px;
+  --chart-temporal-primary-mobile: 2.5px;
+  --chart-temporal-secondary-desktop: 3px;
+  --chart-temporal-secondary-mobile: 2px;
+  --chart-bar-radius: 3px;
+  --chart-padding: clamp(16px,3vw,32px);
+  --chart-label-gutter: 56px;
+  --chart-x-gutter: 36px;
+  --motion-fast: 160ms;
+  --motion-normal: 300ms;
+  --motion-plot: 750ms;
+  --motion-ease: cubic-bezier(.22,.61,.36,1);
+
+  /* Print: A4 portrait, non-bleed; actual 06_MODELO_PDF coordinate contract. */
+  --print-width: 210mm;
+  --print-height: 297mm;
+  --print-margin-top: 10mm; /* header; main content begins 34mm from top */
+  --print-margin-right: 16mm;
+  --print-margin-bottom: 16mm; /* footer line 281mm from top */
+  --print-margin-left: 16mm;
+  --print-content-width: 178mm;
+  --print-grid-columns: 12; /* logical base; actual layouts use 1, 2 or 3 cards */
+  --print-grid-gutter: 4mm;
+  --print-two-col: 86mm;
+  --print-two-col-gutter: 6mm;
+  --print-three-col: 58mm;
+  --print-three-col-gutter: 2mm;
+  --print-content-top: 34mm;
+  --print-content-bottom-y: 273mm;
+  --print-footer-line-y: 281mm;
+  --print-paper: #FFFFFF;
+  --print-ink: var(--brand-navy);
+  --print-muted: #526366;
+  --print-cover-title: 65pt; /* variable 52–65pt */
+  --print-heading: 42pt;
+  --print-subheading: 24pt; /* 22–24pt */
+  --print-chart-title: 17pt;
+  --print-body: 10.5pt;
+  --print-caption: 8.5pt;
+  --print-axis: 8pt;
+  --print-legend: 7.6pt;
+  --print-card-caption: 8.2pt;
+  --print-kpi: 32pt; /* real value 22–32pt; placeholder 13pt */
+  --print-chart-line: 2.2pt;
+  --print-axis-line: .8pt;
+  --print-chart-grid: .55pt;
+  --print-card-radius: 2mm;
+  --print-card-stroke: .6pt;
+}
+/* Apply portal and Morar shared envelope; preserve approved V16 hierarchy. */
+[data-editoria="portal"] {
+  --font-body: var(--font-portal-body);
+  --surface: var(--portal-cream);
+  --text: var(--portal-petrol);
+  --action: var(--brand-fuchsia);
+}
+[data-editoria="morar"] {
+  --font-body: var(--font-morar-body);
+  --surface: var(--portal-cream);
+  --text: var(--portal-petrol);
+  --action: var(--brand-fuchsia);
+}
+[data-editoria="pulso"] {
+  --font-body: var(--font-analysis);
+  --surface: var(--portal-cream);
+  --text: var(--portal-petrol);
+  --action: var(--brand-fuchsia);
+}
+[data-theme="price"]   {--accent-analysis: var(--analysis-price);}
+[data-theme="compare"] {--accent-analysis: var(--analysis-compare);}
+[data-theme="rooms"]   {--accent-analysis: var(--analysis-rooms);}
+[data-theme="trend"]   {--accent-analysis: var(--analysis-trend);}
+[data-theme="stock"]   {--accent-analysis: var(--analysis-stock);}
+[data-theme="rent"]    {--accent-analysis: var(--analysis-rent);}
+[data-surface="analysis-dark"] {
+  --surface: var(--analysis-dark);
+  --text: var(--analysis-dark-text);
+  --grid: var(--analysis-grid-dark);
+}
+[data-surface="analysis-light"] {
+  --surface: var(--study-sheet);
+  --text: var(--study-navy);
+  --grid: var(--analysis-grid-light);
+}
+@media (max-width: 900px) {
+  :root {--hero-height-max:260px;--hero-height-fluid:260px;--card-image-height-max:165px;--font-chart-axis:.8125rem;--chart-label-gutter:44px;}
+}
+@media (max-width: 560px) {
+  :root {--hero-height-max:215px;--hero-height-fluid:215px;--card-image-height-max:150px;--chart-padding:16px;--chart-label-gutter:38px;--font-chart-axis:.8125rem;--font-chart-legend:.875rem;--font-chart-label:.875rem;}
+}
+@media (prefers-reduced-motion: reduce) {
+  :root {--motion-fast:0ms;--motion-normal:0ms;--motion-plot:0ms;}
+  /* Integrators: render final data state immediately; no cursor auto-play, line-draw, parallax, smooth scroll or flashing. */
+}
+@media print {
+  :root {--surface:var(--print-paper);--text:var(--print-ink);--motion-fast:0ms;--motion-normal:0ms;--motion-plot:0ms;}
+}
+/*
+ * USAGE NOTES
+ * - The official brand blue highlights information/first series; fuchsia communicates
+ *   brand action or second series with explicit legend; yellow highlights key figures;
+ *   green marks liquidity/movement where declared, not automatically gains or "good".
+ * - Do not use fuchsia or bright green as small text on cream. Test AA contrast.
+ *   Use dark navy for labels on light/accent panels; white text only on verified dark surface.
+ * - Analysis mode themes preserve the exact existing Studio V6 palettes; secondary
+ *   series can use a contrast from the Brand Book or a differentiated marker/line pattern.
+ *   Colors never encode neighborhoods' priority or ranking without a factual criterion.
+ * - The Asa Norte report uses a particular light paper and deep navy chart insert.
+ *   Editorial serif study headings there are intentional. Do not force Barlow on that
+ *   historical template if the approved visual is being faithfully transferred.
+ * - Existing legacy CSS may have additional decorative colors inside illustrations.
+ *   They are not new brand tokens. Keep assets unchanged; no recoloring images.
+ * - In PDF, use metric dimensions; export vector charts, accessible text and dark labels.
+ *   Adhere to the actual PDF template's layout measurements in 06_MODELO_PDF.
+ * - The original site V16 used Arial for general body, Inter for Pulso; both are explicit.
+ * - Chart library examples use placeholder geometry only, not real data. Production data
+ *   must be supplied and validated by Claude; show "a definir pelo Pablo" when missing.
+ */

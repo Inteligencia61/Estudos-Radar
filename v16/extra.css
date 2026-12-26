@@ -1,0 +1,13 @@
+/* Complementos da homologação V16 (cards da home, crumbs, gráficos) */
+.demo{background:#FFCB08;color:#000D3B;font:700 12px/1.4 DM,monospace;text-align:center;padding:7px 12px;letter-spacing:.03em}
+.crumbs{padding:14px 0 0;font:13px DM,monospace;color:#526366}.crumbs a{color:#163439}
+.chart{margin:14px 0 6px;min-height:120px}.chart svg{display:block;overflow:visible}
+.legend{display:flex;gap:18px;font-size:13px;margin:4px 0}.legend i{display:inline-block;width:18px;height:4px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.bgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+.bcard{display:grid;grid-template-rows:auto 1fr;text-decoration:none;background:#FFFDF6;border:1px solid #C9D4D1;box-shadow:0 8px 22px #16343914;transition:transform .15s}
+.bcard:hover{transform:translateY(-2px);border-color:#163439}.bcard img{width:100%;aspect-ratio:2.2;object-fit:cover;display:block;border-radius:0 0 0 22px}
+.bcard>div{padding:16px 18px 18px}.bcard h3{font:700 2.2rem/1 Barlow,'Arial Narrow',sans-serif;color:#000D3B;margin:4px 0 10px;text-transform:uppercase}
+.bcard .big{font:700 1.9rem/1 Barlow,'Arial Narrow',sans-serif;color:#163439}.bcard .big small{font:400 13px Inter,sans-serif;margin-left:6px}.bcard .meta{font-size:13px;color:#526366;margin-top:8px}
+.bcard.soon{opacity:.85}.bcard.soon h3{color:#526366}
+.btn[aria-disabled="true"]{opacity:.5;cursor:not-allowed}
+@media(max-width:900px){.bgrid{grid-template-columns:1fr 1fr}}@media(max-width:560px){.bgrid{grid-template-columns:1fr}}

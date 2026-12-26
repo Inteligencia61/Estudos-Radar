@@ -1,0 +1,34 @@
+/* Morar em BSB · camada visual V16 sobre o conteúdo de produção (homologação). Conteúdo, dados e scripts não mudam. */
+@font-face{font-family:Inter;src:url(fonts/inter.ttf)}@font-face{font-family:Inter;src:url(fonts/inter-bold.ttf);font-weight:700}@font-face{font-family:Barlow;src:url(fonts/barlow.ttf);font-weight:700}@font-face{font-family:DM;src:url(fonts/dm.ttf)}
+:root{--ink:#000D3B;--marinho:#000D3B;--texto:#163439;--sub:#526366;--linha:#C9D4D1;--bg:#F5F2E9;--card:#FFFDF6;--ceu:#F5F2E9;--azul-xcl:#EEF3EF;
+ --display:Barlow,"Arial Narrow",sans-serif;--body:Inter,system-ui,sans-serif;--serif:Georgia,"Times New Roman",serif}
+body{background:#F5F2E9;color:#163439}
+h1,h2,h3{letter-spacing:0}
+h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.02em;color:#000D3B}
+h3{font-family:Barlow,"Arial Narrow",sans-serif;font-weight:700;color:#000D3B}
+.eyebrow{font-family:DM,monospace!important;opacity:1;color:#3c555b}
+header.top,#tiles{display:none!important}
+.v16demo{background:#FFCB08;color:#000D3B;font:700 12px/1.4 DM,monospace;text-align:center;padding:7px 12px}
+.v16head{display:flex;align-items:center;justify-content:space-between;gap:22px;padding:12px 4%;background:#F5F2E9;border-bottom:1px solid #C9D4D1;font:700 14px Arial,sans-serif}
+.v16head img{width:122px;height:auto;display:block}.v16head nav{display:flex;gap:24px}.v16head a{color:#163439;text-decoration:none}.v16head a:hover{text-decoration:underline}
+.v16head a[aria-current]{color:#ED1165}.v16head .cta{border:1px solid #163439;padding:11px 15px}
+@media(max-width:820px){.v16head nav{display:none}}
+.hero{background:#F5F2E9;display:grid;grid-template-columns:43fr 57fr;align-items:stretch;min-height:clamp(380px,34vw,470px);border-bottom:1px solid #C9D4D1}
+.hero .wrap{max-width:none;margin:0;padding:34px clamp(18px,4vw,64px) 34px!important}
+.hero .ilustra{display:none!important}
+.hero h1{font-family:Barlow,"Arial Narrow",sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:0;color:#000D3B;font-size:clamp(64px,8.4vw,128px);line-height:.88}
+.hero h1::after{content:".";color:#ED1165}
+.hero .ser{font-family:Georgia,serif;color:#163439}
+.v16-art{position:relative;margin:0;overflow:hidden;border-radius:0 0 0 46px}
+.v16-art img{width:100%;height:100%;object-fit:cover;display:block}
+.v16-art .stamp{position:absolute;right:18px;top:18px;width:92px;height:92px;border-radius:50%;background:#ED1165;color:#fff;display:grid;place-content:center;text-align:center;font:700 19px/.95 Barlow,sans-serif;transform:rotate(-12deg)}
+.v16-art figcaption{position:absolute;right:16px;bottom:14px;background:#FFCB08;color:#000D3B;font:700 11px DM,monospace;padding:5px 8px}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.v16-art{height:260px;order:-1}}
+nav.sec{background:#163439}nav.sec a{color:#D6E3DF}nav.sec a.on{background:#FFCB08;color:#000D3B}
+.band{background:#163439}.band .k{border-left-color:#3d5a5e}.kl{color:#A9D2E6}.kd{color:#D6E3DF}.kv{font-family:Barlow,sans-serif;font-weight:700;font-size:34px}
+.bmenu a{font-family:Inter,sans-serif}
+section.cta .in,.cta .in{border-radius:0 0 0 26px}
+a.bt,.bt{background:#ED1165!important;color:#fff!important;border-radius:0!important}
+footer{background:#163439!important;color:#F5F2E9}
+.v16foot{background:#163439;color:#F5F2E9;padding:22px 0 30px;font:13px/1.5 Inter,sans-serif}.v16foot .w{max-width:1160px;margin:0 auto;padding:0 22px;display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.v16foot img{width:96px;filter:brightness(0) invert(1)}.v16foot a{color:#F5F2E9}.v16foot nav{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap}

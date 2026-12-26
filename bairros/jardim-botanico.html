@@ -1,0 +1,191 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Jardim Botânico por dentro · Morar em BSB — em produção</title><style>:root{
+  --ink:#141414; --marinho:#000D3B; --azul:#7FB0DD; --azul-esc:#3B6EA5; --azul-cl:#BFD9F2; --azul-xcl:#EAF1F8; --ceu:#BFD9F2;
+  --fucsia:#ED1165; --ipe:#FFC20E; --ipe-roxo:#8E5CC4; --ipe-rosa:#EC5C9C; --verde:#39B54A;
+  --texto:#2A2723; --sub:#5E5850; --linha:#DDD3C2; --bg:#F2ECE1; --card:#FBF8F2;
+  --display:"Inter Tight",system-ui,sans-serif; --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif; --serif:"Instrument Serif",Georgia,serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--texto);font-family:var(--body);font-size:16px;line-height:1.55}
+h1,h2,h3{font-family:var(--display);color:var(--ink);text-wrap:balance;margin:0;letter-spacing:-.02em}
+p{margin:0 0 .8em}
+a{color:var(--azul-esc)}
+.ser{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0}
+.num{font-variant-numeric:tabular-nums}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.tiles{display:flex;height:12px;overflow:hidden}
+.tiles i{flex:0 0 26px;height:12px;margin-right:2px}
+/* topo */
+header.top{background:var(--ceu)}
+.topin{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 22px;max-width:1160px;margin:0 auto}
+.topin img{height:38px;width:auto;display:block}
+.marca{font-family:var(--display);font-weight:900;font-size:20px;color:var(--ink);text-decoration:none;letter-spacing:-.03em}
+.marca b{background:var(--ipe);padding:0 6px;margin-left:4px;font-size:15px;vertical-align:3px}
+nav.sec{position:sticky;top:0;z-index:10;background:var(--ink)}
+nav.sec .wrap{display:flex;gap:2px;overflow-x:auto;padding-top:8px;padding-bottom:8px;scrollbar-width:none}
+nav.sec a{flex:none;color:var(--azul-cl);text-decoration:none;font-weight:600;font-size:13.5px;padding:7px 11px;border-radius:4px;white-space:nowrap}
+nav.sec a:hover{background:#2E2B27;color:#fff}
+nav.sec a.on{background:var(--ipe);color:var(--ink)}
+/* hero */
+.hero{background:var(--ceu);position:relative;overflow:hidden}
+.hero .wrap{position:relative;z-index:2;padding-top:44px;padding-bottom:clamp(170px,21vw,330px)}
+.eyebrow{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11.5px;letter-spacing:2.2px;text-transform:uppercase;color:var(--ink);opacity:.75}
+.hero h1{font-size:clamp(56px,10vw,128px);font-weight:900;line-height:.92;letter-spacing:-.05em;margin:12px 0 8px}
+.hero .ser{font-size:clamp(24px,3.4vw,40px);line-height:1.1;color:var(--ink);display:block;max-width:22ch}
+.hero p.lead{max-width:60ch;margin-top:18px;font-size:17px}
+.hero .ilustra{position:absolute;left:0;right:0;bottom:0;height:clamp(150px,20vw,320px);z-index:1;pointer-events:none}
+.hero .ilustra svg{width:100%;height:100%;display:block}
+/* faixa de números */
+.band{background:var(--ink);color:#fff}
+.band .wrap{display:grid;grid-template-columns:repeat(5,1fr);padding-top:18px;padding-bottom:18px}
+.band .k{padding:0 16px;border-left:1px solid #3A3733}.band .k:first-child{border-left:0;padding-left:0}
+.kl{font-size:10.5px;font-weight:700;color:var(--azul);letter-spacing:.9px;text-transform:uppercase}
+.kv{font-family:var(--display);font-size:30px;font-weight:800;line-height:1.1}
+.kd{font-size:12px;color:var(--azul-cl)}
+@media (max-width:860px){.band .wrap{grid-template-columns:repeat(2,1fr);row-gap:16px}.band .k:nth-child(odd){border-left:0;padding-left:0}}
+/* seções */
+section.s{padding:64px 0 10px}
+.sh{display:grid;grid-template-columns:120px 1fr;gap:24px;margin-bottom:26px}
+.sh .n{font-family:var(--display);font-weight:900;font-size:64px;line-height:.9;color:var(--ink);opacity:.12}
+.sh h2{font-size:clamp(32px,4.5vw,52px);font-weight:900;line-height:1}
+.sh h2 .ser{font-size:.92em}
+.sh .lead{max-width:66ch;margin-top:12px;font-size:17px;color:var(--texto)}
+@media (max-width:700px){.sh{grid-template-columns:1fr;gap:4px}.sh .n{font-size:40px}}
+.card{background:var(--card);border:1px solid var(--linha);border-radius:6px;padding:20px 22px}
+.grid{display:grid;gap:16px}.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:900px){.g3,.g4{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.g2,.g3,.g4{grid-template-columns:1fr}}
+.card h3{font-size:19px;margin-bottom:6px}
+.big{font-family:var(--display);font-weight:900;font-size:44px;line-height:1;color:var(--ink);letter-spacing:-.03em}
+.muted{color:var(--sub)}.small{font-size:13px}.xs{font-size:12px}
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;padding:3px 8px;border-radius:3px;background:var(--azul-xcl);color:var(--azul-esc)}
+.tag.y{background:#FFF1C2;color:#6B5200}.tag.p{background:#FDE0EC;color:#8A1446}
+.fonte{font-size:12px;color:var(--sub);margin-top:10px}
+.fonte a{color:var(--sub)}
+/* tabelas */
+.tw{overflow-x:auto}
+table.t{border-collapse:collapse;width:100%;font-size:14px}
+table.t th{font-size:11.5px;color:var(--azul-esc);text-align:left;padding:7px 8px;border-bottom:1.5px solid var(--ink);font-weight:700;white-space:nowrap}
+table.t td{padding:8px;border-bottom:1px solid var(--linha);vertical-align:top}
+table.t td.r,table.t th.r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+table.t tr:hover td{background:var(--azul-xcl)}
+/* barras horizontais */
+.hb{display:grid;grid-template-columns:150px 1fr 56px;gap:10px;align-items:center;font-size:14px;margin:6px 0}
+.hb .tr{height:12px;background:#E8E0D2;border-radius:2px;overflow:hidden}
+.hb .tr i{display:block;height:100%;background:var(--azul-esc)}
+.hb .v{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+/* linha do tempo */
+.tl{position:relative;margin-left:8px;border-left:2px solid var(--ink);padding-left:26px}
+.tl .ev{position:relative;margin-bottom:22px}
+.tl .ev::before{content:"";position:absolute;left:-34px;top:6px;width:12px;height:12px;background:var(--ipe);border:2px solid var(--ink);border-radius:50%}
+.tl .ano{font-family:var(--display);font-weight:900;font-size:22px;color:var(--ink)}
+.tl .ev p{margin:2px 0 0;max-width:70ch}
+/* abas e chips */
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 14px}
+.chips button{border:1px solid var(--linha);background:#fff;color:var(--ink);font:600 13px var(--body);padding:6px 12px;border-radius:99px;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+/* árvores */
+.meses{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;margin:6px 0 18px}
+.meses button{border:1px solid var(--linha);background:#fff;font:700 12px var(--body);padding:8px 0;border-radius:4px;cursor:pointer;color:var(--ink)}
+.meses button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.arv{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.arv .card{position:relative;transition:opacity .25s, transform .25s}
+.arv .card.apaga{opacity:.32}
+.arv .card .flor{position:absolute;top:16px;right:16px;width:34px;height:34px;border-radius:50%;border:2px solid var(--ink)}
+.arv .cal{display:grid;grid-template-columns:repeat(12,1fr);gap:2px;margin-top:10px}
+.arv .cal i{height:7px;background:#E8E0D2;border-radius:1px}
+.arv .cal i.f{background:var(--c,var(--ipe))}.arv .cal i.fr{background:#7A9A3A}
+.sci{font-family:var(--serif);font-style:italic;color:var(--sub);font-size:15px}
+/* aves */
+.aves{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.ave{background:var(--card);border:1px solid var(--linha);border-radius:6px;padding:16px 18px;display:flex;gap:14px;align-items:flex-start}
+.ave svg{flex:none;width:54px;height:54px}
+.ave h3{font-size:16px;margin:0}
+.ave p{font-size:13.5px;margin:4px 0 0}
+/* trânsito */
+.tbox{background:var(--card);border:1px solid var(--linha);border-radius:6px;padding:18px 18px 12px}
+.tctl{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:8px}
+.tclock{font-family:var(--display);font-weight:900;font-size:44px;line-height:1;min-width:120px;color:var(--ink)}
+.tctl input[type=range]{flex:1;min-width:200px;accent-color:var(--ink)}
+.btn{border:0;background:var(--ink);color:#fff;font:700 14px var(--body);padding:10px 16px;border-radius:4px;cursor:pointer}
+.btn.sec{background:#fff;color:var(--ink);border:1.5px solid var(--ink)}
+.tpct{font-size:14px;color:var(--sub)}
+#tmap{width:100%;height:auto;display:block;background:#F6F1E7;border-radius:4px}
+#tmap .tr{fill:none;stroke-linecap:round;stroke-width:16;stroke:transparent;transition:stroke .5s ease, stroke-width .5s ease;cursor:pointer}
+#tmap .tr.tk{stroke-width:20}
+#tmap .tr[data-c="1"],#tmap .tr[data-c="2"],#tmap .tr[data-c="3"]{stroke-opacity:1}
+#tmap .tr[data-c="1"]{stroke:#F2C200;stroke-width:30}
+#tmap .tr[data-c="2"]{stroke:#F07800;stroke-width:38}
+#tmap .tr[data-c="3"]{stroke:#D01818;stroke-width:44}
+#tmap .tr:hover{stroke-width:50}
+#tmap .tq{font:700 58px var(--body);fill:var(--ink);opacity:.55}
+#tmap .te{font:600 52px var(--body);fill:var(--ink);opacity:.6}
+.leg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin:10px 0 4px}
+.leg span{display:inline-flex;align-items:center;gap:6px}
+.sw{display:inline-block;width:18px;height:6px;border-radius:2px;flex:none}
+.c0{background:#C9BEA8}.c1{background:#F2C200}.c2{background:#F07800}.c3{background:#D01818}
+.tbars{display:grid;grid-template-columns:repeat(20,1fr);gap:3px;height:120px;margin-top:10px}
+.tb{border:0;background:none;padding:0;cursor:pointer;display:flex;flex-direction:column;align-items:stretch;gap:4px}
+.tbv{flex:1;position:relative;background:#EFE8DA;border-radius:2px}
+.tbv i{position:absolute;left:0;right:0;bottom:0;border-radius:2px}
+.tbv .t1{background:#F2C200}.tbv .t2{background:#D01818}
+.tbl{font-size:10px;color:var(--sub);text-align:center;white-space:nowrap}
+.tb.on .tbv{outline:2px solid var(--ink)}.tb.on .tbl{color:var(--ink);font-weight:700}
+.tlist{list-style:none;margin:0;padding:0;font-size:13.5px}
+.tlist li{display:grid;grid-template-columns:18px 1fr auto;gap:8px;align-items:center;padding:7px 0;border-bottom:1px solid var(--linha)}
+.tlist li em{font-style:normal;font-size:12px;color:var(--sub)}
+.tlist li.vazio{display:block;color:var(--sub)}
+.atalhos{display:flex;gap:6px;flex-wrap:wrap}
+.atalhos button{border:1px solid var(--linha);background:#fff;font:600 12.5px var(--body);padding:5px 10px;border-radius:99px;cursor:pointer}
+table.heat{border-collapse:separate;border-spacing:2px;width:100%;font-size:11px}
+table.heat th{font-weight:600;color:var(--sub);padding:2px 4px;white-space:nowrap}
+table.heat tbody th{text-align:left;color:var(--ink);font-size:12.5px}
+table.heat td{height:26px;border-radius:2px}
+table.heat td.na{background:repeating-linear-gradient(45deg,#EEE7DA 0 4px,#F6F1E7 4px 8px)}
+.tip{position:fixed;pointer-events:none;background:var(--ink);color:#fff;font-size:12.5px;line-height:1.4;padding:7px 10px;border-radius:4px;z-index:30;display:none;max-width:320px}
+/* curiosidades */
+.cur{counter-reset:c}
+.cur .card{position:relative;padding-top:44px}
+.cur .card::before{counter-increment:c;content:counter(c,decimal-leading-zero);position:absolute;top:14px;left:22px;font:900 14px var(--display);background:var(--ipe);padding:2px 7px}
+/* rodapé */
+.fontes{font-size:13px;color:var(--sub);columns:2;column-gap:32px}
+.fontes li{margin-bottom:6px;break-inside:avoid}
+@media (max-width:700px){.fontes{columns:1}}
+footer{background:var(--ink);color:#CFC8BB;margin-top:60px;padding:30px 0;font-size:13px}
+footer .wrap{display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+footer img{height:34px;background:#fff;padding:6px 10px;border-radius:4px}
+.q{font-family:var(--serif);font-style:italic;font-size:26px;line-height:1.25;color:var(--ink);border-left:4px solid var(--ipe);padding-left:18px;margin:8px 0 18px;max-width:40ch}
+.q small{display:block;font-family:var(--body);font-style:normal;font-size:12.5px;color:var(--sub);margin-top:6px}
+.grid>*{min-width:0}
+.tbars{grid-template-columns:repeat(20,minmax(0,1fr))}
+.tb{min-width:0}
+@media (max-width:640px){.tbl{font-size:8.5px}.tb:nth-child(even) .tbl{visibility:hidden}.tclock{font-size:34px;min-width:90px}.hb{grid-template-columns:110px 1fr 50px}.meses{grid-template-columns:repeat(6,1fr)}}
+
+.voltar{font:600 13px/1 Inter,sans-serif;color:inherit;text-decoration:none;margin-right:14px;opacity:.8}.voltar:hover{opacity:1;text-decoration:underline}
+.card.agora{outline:3px solid var(--ipe);outline-offset:-3px}
+.pend{display:inline-block;font:600 11px/1 Inter;letter-spacing:.04em;text-transform:uppercase;background:#141414;color:#fff;padding:4px 7px;border-radius:3px;vertical-align:middle;margin-left:6px}
+.prom td,.prom th{padding:8px 10px;border-bottom:1px solid #E3DCCD;text-align:left;vertical-align:top;font-size:14px}.prom{border-collapse:collapse;width:100%}.st-ok{color:#2E7D32;font-weight:700}.st-no{color:#C62828;font-weight:700}.st-meio{color:#B26A00;font-weight:700}
+
+.bmenu{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 18px}
+.bmenu span{font:600 11px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:1.6px;text-transform:uppercase;opacity:.7;margin-right:4px}
+.bmenu a{border:1px solid rgba(20,20,20,.18);background:rgba(255,255,255,.7);color:var(--ink);font:600 12.5px var(--body);padding:5px 11px;border-radius:99px;text-decoration:none;transition:background .2s}
+.bmenu a:hover{background:#fff}
+.bmenu a[aria-current="page"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.cta{padding:6px 0 34px}
+.cta .in{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;background:#141414;color:#fff;border-radius:6px;padding:22px 26px}
+.cta h3{margin:0 0 6px;font-family:var(--display);font-size:24px;letter-spacing:-.02em;color:#fff}
+.cta p{margin:0;opacity:.85;font-size:15px}
+.cta a.bt{background:var(--ipe);color:#141414;font-weight:800;padding:12px 18px;border-radius:4px;text-decoration:none;white-space:nowrap}
+.cta.claro .in{background:#FBF8F2;color:var(--ink);border:1px solid var(--linha)}
+.cta.claro h3{color:var(--ink)}.cta.claro p{opacity:1;color:var(--sub)}
+.cta.claro a.bt{background:var(--fucsia);color:#fff}
+@media(max-width:720px){.cta .in{grid-template-columns:1fr}}
+.bmenu a.bh{border:0;background:none;padding:5px 6px 5px 0;font:600 11px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:1.6px;text-transform:uppercase;opacity:.75;text-decoration:underline;text-underline-offset:3px;color:var(--ink)}.bmenu a.bh:hover{opacity:1;background:none}
+
+.topd{display:flex;align-items:center;gap:14px}
+.vtop{font:700 13px/1 Inter,sans-serif;color:#fff;background:var(--fucsia);padding:8px 12px;border-radius:99px;text-decoration:none;white-space:nowrap}.vtop:hover{filter:brightness(.92)}
+@media(max-width:560px){.vtop{font-size:11.5px;padding:7px 9px;white-space:normal;text-align:center;line-height:1.2;max-width:150px}.topd{gap:8px}.topd img{height:28px}.topin .voltar{display:none}}
+</style><link rel="stylesheet" href="../v16/morar-skin.css"></head><body><div class="v16demo">HOMOLOGAÇÃO V16 · prévia para aprovação do Pablo · conteúdo igual ao site no ar, layout novo · artes editoriais, não fotos documentais</div>
+<header class="v16head"><a href="../" aria-label="Pulso 61"><img src="../v16/logo61.png" alt="61 Imóveis"></a><nav><a href="https://www.61imoveis.com">Comprar</a><a href="../venda?de=v16-morar-topo">Vender</a><a href="./" aria-current="page">Morar em BSB</a><a href="../">Pulso 61</a></nav><a class="cta" href="../venda?bairro=jardim-botanico&amp;de=v16-morar-btn">Vender com a 61</a></header><section class="hero"><div class="wrap"><nav class="bmenu" aria-label="Bairros"><a class="bh" href="index.html">Morar em BSB</a></nav><p class="eyebrow">MORAR EM BSB · GUIA DE BAIRRO</p><h1>Jardim Botânico</h1><span class="ser">Guia em produção.</span><p class="lead">O guia de Jardim Botânico está sendo escrito com a mesma régua dos outros bairros: história, quem mora, trânsito, escolas, comércio, árvores, aves e comunidade, cada bloco com fonte e ano. Até lá, esta página só mostra o layout.</p></div><figure class="v16-art"><img src="../v16/bairros/jardim-botanico-03.webp" alt="Arte editorial de Jardim Botânico"><span class="stamp" aria-hidden="true">FEITO<br>DE BSB</span><figcaption>ARTE EDITORIAL · JARDIM BOTÂNICO</figcaption></figure></section><div class="v16foot"><div class="w"><a href="../"><img src="../v16/logo61-vazada.png" alt="61 Imóveis"></a><span>Morar em BSB · guias de bairro da 61 Imóveis. Versão em homologação: o site no ar continua sendo o oficial até a aprovação.</span><nav><a href="./">Morar em BSB</a><a href="../">Pulso 61</a><a href="https://www.61imoveis.com">61imoveis.com</a><a href="https://www.instagram.com/61imoveis/">Instagram</a></nav></div></div></body></html>
